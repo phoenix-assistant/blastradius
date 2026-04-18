@@ -1,0 +1,43 @@
+{
+  "name": "@phoenixaihub/blastradius",
+  "version": "1.0.0",
+  "description": "Change Impact Predictor — quantifies the risk of deploying code changes using static call graph analysis and PageRank-style risk propagation",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "blastradius": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/tests/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "blast-radius",
+    "change-impact",
+    "risk",
+    "call-graph",
+    "static-analysis",
+    "deploy",
+    "pagerank",
+    "opentelemetry"
+  ],
+  "author": "phoenix-assistant",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phoenix-assistant/blastradius.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}
